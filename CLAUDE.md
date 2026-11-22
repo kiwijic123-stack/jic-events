@@ -58,6 +58,9 @@ jsdomテストの定型：`win.Element.prototype.scrollIntoView=function(){}`、
 - 文法会の当日Zoomは、クラス別日程の各クラスのカードの「当日のZoomを見る」ボタン→合言葉で表示。Zoom情報は合言葉で暗号化（AES-GCM／PBKDF2 15万回）して `BUNPOU_LOCK` に置く。合言葉を変えるときは、新しい合言葉で暗号化し直して salt/iv/ct を差し替える（合言葉そのものはこのファイルにもサイトにも書かない。運用者が知っている）
 - 文法会のページの一番上に「文法ブラッシュアップ講座 クラス別日程」（`BUNPOU_CLASSES` 配列。参加者名は載せない。祝日は hol:true）
 - `deadline: "11月13日（金）"` → カードのタイトル上に「〆 お申込みは◯◯まで」の帯（募集中のときだけ）
+- `titleParts`／`theme`／`descParts`＝改行ズレを防ぐ文節の配列 `[[文節,文節],[文節]]`（外側＝行、内側＝割らない単位）。`theme` はタイトル下のテーマ表示。長い日本語を載せるときはこれを使う。`title` は画像alt等に使うのでタグを入れない
+- `applyParts`＝募集中だけ説明の末尾に足す申込の案内（終了後は出ない）。`free: true`＝「参加無料」タグ（付けたイベントにだけ出る。fee の文言からは自動判定しないので、他の無料イベントで出したいときも free: true を足す）
+- お話会を複数回まとめて告知するとき：回ごとに1件ずつ登録し、チラシは同じ画像を各回に付ける。申込フォームは共通の1本（Q2で回を選ぶ）。画像は新規ファイルなので `git add` を忘れない
 - `alwaysOpen: true` → 日付葉が「随時受付中」（無料個別相談 → /soudan/ へリンク）
 
 ## 公開してよいZoom
@@ -71,7 +74,7 @@ jsdomテストの定型：`win.Element.prototype.scrollIntoView=function(){}`、
 
 - Open Session申込：1FAIpQLSdCXBwgwCq3UYV7C7KLxOC52AY4gM3Mhik0PiTcPBP7oAkNgA（確認メッセージでZoom案内）
 - Open Session振り返りシート：1FAIpQLSeYJC-mzvyECS9b-zfpFlDxvwLt-OfqlIr03Ct4p0Bv76KF5A
-- ざっくばらんお話会 申込（使い回し）：1FAIpQLScDccNIn6fhKZQvkRjJgJZljSf925XePuJNvlAneJl_9XeNJg（確認メッセージでZoom案内）
+- ざっくばらんお話会 申込（使い回し）：1FAIpQLScDccNIn6fhKZQvkRjJgJZljSf925XePuJNvlAneJl_9XeNJg（2026-11-22時点のフォーム説明文は「参加のご案内はメールでお送りします」。11/5時点では確認メッセージでZoom案内だった。回が変わるたびにQ2の選択肢とカレンダーの日時を照合）
 - ざっくばらんお話会 振り返りシート（使い回し）：1FAIpQLSdQMSeHFh2gCY2OI7--Qon5fN4V6vPr28tBdTNvewkdbMT43g
 - 2つとも「回答を1回に制限」オフ・「回答の編集」オフ。参加者には「イベントカレンダーを見てね」だけで済む導線（申込も振り返りもサイトのカードから）
 

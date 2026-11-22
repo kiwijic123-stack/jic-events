@@ -147,6 +147,63 @@ const EVENTS = [
     afterLink: "https://docs.google.com/forms/d/e/1FAIpQLSdQMSeHFh2gCY2OI7--Qon5fN4V6vPr28tBdTNvewkdbMT43g/viewform"
   },
   {
+    title: "JICざっくばらんお話会 11月・12月 第1回",
+    titleParts: [["JICざっくばらん","お話会"],["11月・12月 ","第1回"]],
+    theme: [["私の経験や","得意なことを、"],["どんな仕事に","できる？"]],
+    category: "お話会",
+    format: "オンライン",
+    date: "2026-11-25",
+    dateLabel: "11月25日（水）",
+    time: "12:00 ー 13:00",
+    place: "オンライン（日本時間）",
+    fee: "参加無料・事前申込制",
+    descParts: [["日本語教師・","日本語講師の方へ。"],["これから","教えたい方、","JICが初めての方も","歓迎です。"]],
+    applyParts: [["全3回のうち、","1回だけでも、","複数回でも","申し込めます。"]],
+    free: true,
+    image: "ohanashi-flyer-nov-dec.jpg",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLScDccNIn6fhKZQvkRjJgJZljSf925XePuJNvlAneJl_9XeNJg/viewform",
+    linkLabel: "申し込みフォームへ",
+    afterLink: "https://docs.google.com/forms/d/e/1FAIpQLSdQMSeHFh2gCY2OI7--Qon5fN4V6vPr28tBdTNvewkdbMT43g/viewform"
+  },
+  {
+    title: "JICざっくばらんお話会 11月・12月 第2回",
+    titleParts: [["JICざっくばらん","お話会"],["11月・12月 ","第2回"]],
+    theme: [["自分の仕事の","料金、"],["どう決める？"]],
+    category: "お話会",
+    format: "オンライン",
+    date: "2026-11-30",
+    dateLabel: "11月30日（月）",
+    time: "21:00 ー 22:00",
+    place: "オンライン（日本時間）",
+    fee: "参加無料・事前申込制",
+    descParts: [["日本語教師・","日本語講師の方へ。"],["これから","教えたい方、","JICが初めての方も","歓迎です。"]],
+    applyParts: [["全3回のうち、","1回だけでも、","複数回でも","申し込めます。"]],
+    free: true,
+    image: "ohanashi-flyer-nov-dec.jpg",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLScDccNIn6fhKZQvkRjJgJZljSf925XePuJNvlAneJl_9XeNJg/viewform",
+    linkLabel: "申し込みフォームへ",
+    afterLink: "https://docs.google.com/forms/d/e/1FAIpQLSdQMSeHFh2gCY2OI7--Qon5fN4V6vPr28tBdTNvewkdbMT43g/viewform"
+  },
+  {
+    title: "JICざっくばらんお話会 11月・12月 第3回",
+    titleParts: [["JICざっくばらん","お話会"],["11月・12月 ","第3回"]],
+    theme: [["個人レッスン","以外に、"],["どんな仕事が","ある？"]],
+    category: "お話会",
+    format: "オンライン",
+    date: "2026-12-10",
+    dateLabel: "12月10日（木）",
+    time: "12:00 ー 13:00",
+    place: "オンライン（日本時間）",
+    fee: "参加無料・事前申込制",
+    descParts: [["日本語教師・","日本語講師の方へ。"],["これから","教えたい方、","JICが初めての方も","歓迎です。"]],
+    applyParts: [["全3回のうち、","1回だけでも、","複数回でも","申し込めます。"]],
+    free: true,
+    image: "ohanashi-flyer-nov-dec.jpg",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLScDccNIn6fhKZQvkRjJgJZljSf925XePuJNvlAneJl_9XeNJg/viewform",
+    linkLabel: "申し込みフォームへ",
+    afterLink: "https://docs.google.com/forms/d/e/1FAIpQLSdQMSeHFh2gCY2OI7--Qon5fN4V6vPr28tBdTNvewkdbMT43g/viewform"
+  },
+  {
     title: "JIC Café&Bar",
     category: "お話会",
     format: "オンライン",
@@ -967,6 +1024,11 @@ section{padding:36px 0}
 }
 .tag.cat{background:var(--kiwi-soft);color:var(--kiwi)}
 .tag.fmt{background:#EDF1F5;color:var(--ai)}
+.tag.free{background:#3F8A5A;color:#fff}
+@media(max-width:420px){.tag-row.has-free{gap:5px}.tag-row.has-free .tag{padding:2.5px 7px;font-size:11px;letter-spacing:0}}
+@media(max-width:360px){.tag-row.has-free .tag.fmt{display:none}}
+@media(max-width:360px){.event-body h3.t-parts{font-size:15px;letter-spacing:0}}
+.event-card.past .tag.free{background:#9AA3AB}
 .event-body h3{font-size:17.5px;color:var(--ai);line-height:1.55;margin-bottom:8px}
 .event-body p.desc{font-size:14px;color:var(--sumi);margin-bottom:12px}
 .meta{
@@ -978,6 +1040,18 @@ section{padding:36px 0}
 .when-date{margin:0;font-size:19px;font-weight:700;color:var(--sumi);line-height:1.45;letter-spacing:.02em}
 .when-time{margin:2px 0 0;font-size:17px;font-weight:700;color:var(--sumi);line-height:1.45;letter-spacing:.03em}
 .nobr{white-space:nowrap}
+.ph-line{display:block}
+.ph{display:inline-block;white-space:pre}
+.oc-sub{display:block}
+.btn-os-apply{border:none;font-family:inherit;cursor:pointer}
+@media(max-width:400px){
+  .event-body .btn-detail,.event-body .btn-after{padding-left:8px;padding-right:8px;letter-spacing:.01em}
+  #oc-apply,#oc-furikaeri{padding-left:8px;padding-right:8px;letter-spacing:0}
+  .oc-note{padding-left:10px;padding-right:10px}
+}
+.event-theme{margin:0 0 10px;font-size:18px;font-weight:700;line-height:1.55;color:#2F6E47}
+.event-card.past .event-theme{color:var(--muted)}
+@media(max-width:480px){.event-theme{font-size:16.5px}}
 .cat-kouryu .when{border-left-color:#C9A227;background:#FBF6E6}
 .cat-bunpou .when{border-left-color:#8C2332;background:#FAF0F1}
 .cat-ohanashi .when{border-left-color:#3F8A5A;background:#EEF6F1}
@@ -1580,11 +1654,11 @@ section{scroll-margin-top:84px}
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="oc-title">
     <button class="modal-close" id="oc-close" aria-label="閉じる">×</button>
     <p class="modal-eyebrow">お申し込みの前に</p>
-    <h3 id="oc-title">前回ご参加分の「振り返りシート」は<br>ご記入がお済みですか？</h3>
+    <h3 id="oc-title"><span class="ph-line"><span class="ph">前回ご参加分の</span></span><span class="ph-line"><span class="ph">「振り返りシート」は</span></span><span class="ph-line"><span class="ph">ご記入が</span><span class="ph">お済みですか？</span></span></h3>
     <p class="oc-note" id="oc-note">Open Sessionは、みなさんの振り返りを次回の内容づくりに生かしています。前回ご参加の方は、お申し込みの前にご記入をお願いします。</p>
-    <a class="btn-detail" id="oc-apply" href="#" target="_blank" rel="noopener">記入済み・はじめて参加する方<br><span class="oc-sub">→ 申込フォームへ進む</span></a>
-    <a class="btn-after" id="oc-furikaeri" href="#" target="_blank" rel="noopener">まだの方<br><span class="oc-sub">→ 先に振り返りシートを記入する</span></a>
-    <p class="zm-note">振り返りシートのご記入後、改めてこのボタンからお申し込みください。</p>
+    <a class="btn-detail" id="oc-apply" href="#" target="_blank" rel="noopener"><span class="ph-line"><span class="ph">記入済み・</span><span class="ph">はじめて参加する方</span></span><span class="oc-sub"><span class="ph-line"><span class="ph">→ 申込フォームへ進む</span></span></span></a>
+    <a class="btn-after" id="oc-furikaeri" href="#" target="_blank" rel="noopener">まだの方<span class="oc-sub"><span class="ph-line"><span class="ph">→ 先に</span><span class="ph">振り返りシートを</span><span class="ph">記入する</span></span></span></a>
+    <p class="zm-note"><span class="ph-line"><span class="ph">振り返りシートの</span><span class="ph">ご記入後、</span></span><span class="ph-line"><span class="ph">改めてこのボタンから</span><span class="ph">お申し込みください。</span></span></p>
   </div>
 </div>
 
@@ -1726,6 +1800,8 @@ window.jicSend = function(body){
   // 日付・時間の途中で改行しない（「11月25日（水）」「21:30 〜 22:30」をひとかたまりにする）
   function nobrDate(t){ return String(t).replace(/(\d{1,2}月\d{1,2}日(（.）)?)/g, '<span class="nobr">$1</span>'); }
   function nobrTime(t){ return String(t).replace(/(\d{1,2}:\d{2})\s*[ー〜~\-－]\s*(\d{1,2}:\d{2})/g, '<span class="nobr">$1 〜 $2</span>'); }
+  // 文節の途中で改行しない：[[文節,文節],[文節]] の外側＝行のまとまり、内側＝これ以上割らない単位
+  function phrases(rows){ return rows.map(r=>'<span class="ph-line">'+r.map(p=>'<span class="ph">'+p+'</span>').join("")+'</span>').join(""); }
   function cardHTML(ev, isPast){
     let btn = "";
     if(!isPast && ev.zoom && ev.category === "交流会"){
@@ -1743,23 +1819,25 @@ window.jicSend = function(body){
     }
     if(ev.afterLink){
       btn += '<a class="btn-after" href="'+ev.afterLink+'" target="_blank" rel="noopener">' +
-        (isPast ? '振り返りシートを書く' : '振り返りシートを書く（ご参加後）') + '</a>';
+        '<span class="ph">振り返りシートを</span><span class="ph">書く</span>'+(isPast ? '' : '<span class="ph">（ご参加後）</span>') + '</a>';
     }
     return '<article class="event-card'+(isPast?' past':'')+(ev.category==='交流会'?' cat-kouryu':'')+(ev.category==='お話会'?' cat-ohanashi':'')+(ev.category==='文法会'?' cat-bunpou':'')+'" data-cat="'+ev.category+'">' +
       (ev.deadline && !isPast ? '<p class="deadline-band"><span class="dl-mark">〆</span><span class="dl-text">お申込みは'+ev.deadline+'まで</span></p>' : '') +
       leafHTML(ev, isPast) +
       '<div class="event-body">' +
-        '<div class="tag-row">' +
+        '<div class="tag-row'+(ev.free?' has-free':'')+'">' +
           '<span class="tag cat">'+(ev.category==='お話会'?'JICひろば':ev.category)+'</span>' +
           '<span class="tag fmt">'+ev.format+'</span>' +
+          (ev.free ? '<span class="tag free">参加無料</span>' : '') +
         '</div>' +
-        '<h3>'+ev.title+'</h3>' +
+        (ev.titleParts ? '<h3 class="t-parts">'+phrases(ev.titleParts) : '<h3>'+ev.title)+'</h3>' +
+        (ev.theme ? '<p class="event-theme">'+phrases(ev.theme)+'</p>' : '') +
         '<div class="when">' +
           '<p class="when-date">'+nobrDate(ev.dateLabel)+'</p>' +
           (ev.time ? '<p class="when-time">'+nobrTime(ev.time)+'</p>' : '') +
         '</div>' +
         (ev.image ? '<img class="event-img" src="'+ev.image+'" alt="'+ev.title+' ご案内" loading="lazy">' : '') +
-        (ev.description ? '<p class="desc">'+ev.description+'</p>' : '') +
+        (ev.descParts ? '<p class="desc">'+phrases(ev.descParts.concat(!isPast && ev.applyParts ? ev.applyParts : []))+'</p>' : ev.description ? '<p class="desc">'+ev.description+'</p>' : '') +
         '<div class="meta">' +
           '<span>'+ev.place+'</span>' +
           '<span>'+ev.fee+'</span>' +
@@ -2153,7 +2231,7 @@ window.jicSend = function(body){
       const ev = EVENTS[+ob.dataset.ei];
       document.getElementById("oc-apply").href = ev.link;
       document.getElementById("oc-furikaeri").href = ev.afterLink;
-      document.getElementById("oc-note").textContent = (ev.category === "お話会" ? "ざっくばらんお話会" : ev.category) + "は、みなさんの振り返りを次回の内容づくりに生かしています。前回ご参加の方は、お申し込みの前にご記入をお願いします。";
+      document.getElementById("oc-note").innerHTML = phrases([[(ev.category === "お話会" ? "ざっくばらんお話会" : ev.category) + "は、"], ["みなさんの振り返りを"], ["次回の", "内容づくりに", "生かしています。"], ["前回ご参加の方は、"], ["お申し込みの前に"], ["ご記入を", "お願いします。"]]);
       ocOverlay.hidden = false;
       document.body.style.overflow = "hidden";
       return;
